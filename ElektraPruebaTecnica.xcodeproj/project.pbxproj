@@ -1,0 +1,529 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5D0BB4E92E85C34E00145AFF /* ElektraPruebaTecnicaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB4E82E85C34E00145AFF /* ElektraPruebaTecnicaApp.swift */; };
+		5D0BB4EB2E85C34E00145AFF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB4EA2E85C34E00145AFF /* ContentView.swift */; };
+		5D0BB4ED2E85C35B00145AFF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5D0BB4EC2E85C35B00145AFF /* Assets.xcassets */; };
+		5D0BB4F02E85C35B00145AFF /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5D0BB4EF2E85C35B00145AFF /* Preview Assets.xcassets */; };
+		5D0BB4FE2E85C70500145AFF /* GenericError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB4FD2E85C70500145AFF /* GenericError.swift */; };
+		5D0BB5002E85C78600145AFF /* AsyncImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB4FF2E85C78600145AFF /* AsyncImageView.swift */; };
+		5D0BB5022E85C79C00145AFF /* ApiManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5012E85C79C00145AFF /* ApiManager.swift */; };
+		5D0BB5052E85C8A500145AFF /* ProductsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5042E85C8A500145AFF /* ProductsRepository.swift */; };
+		5D0BB5072E85C8BB00145AFF /* ProductsRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5062E85C8BB00145AFF /* ProductsRepositoryProtocol.swift */; };
+		5D0BB50D2E85C99C00145AFF /* ButtonGeneric.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB50C2E85C99C00145AFF /* ButtonGeneric.swift */; };
+		5D0BB50F2E85C9AB00145AFF /* CardGeneric.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB50E2E85C9AB00145AFF /* CardGeneric.swift */; };
+		5D0BB5112E85C9FE00145AFF /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5102E85C9FE00145AFF /* HomeView.swift */; };
+		5D0BB5132E85CA7C00145AFF /* ListProductView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5122E85CA7C00145AFF /* ListProductView.swift */; };
+		5D0BB5152E85CA8D00145AFF /* ListProductViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5142E85CA8D00145AFF /* ListProductViewModel.swift */; };
+		5D0BB5172E85CA9F00145AFF /* ProductsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5162E85CA9F00145AFF /* ProductsModel.swift */; };
+		5D0BB51A2E85CB8A00145AFF /* UseCaseProducts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5192E85CB8A00145AFF /* UseCaseProducts.swift */; };
+		5D0BB51C2E85CBAA00145AFF /* UseCaseProductsProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB51B2E85CBAA00145AFF /* UseCaseProductsProtocol.swift */; };
+		5D0BB51F2E85CC4E00145AFF /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB51E2E85CC4E00145AFF /* LoadingView.swift */; };
+		5D0BB5232E85CCA100145AFF /* DestinationEnum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5222E85CCA100145AFF /* DestinationEnum.swift */; };
+		5D0BB5252E85CCB100145AFF /* NavigationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0BB5242E85CCB100145AFF /* NavigationManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5D0BB4E52E85C34E00145AFF /* ElektraPruebaTecnica.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ElektraPruebaTecnica.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D0BB4E82E85C34E00145AFF /* ElektraPruebaTecnicaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElektraPruebaTecnicaApp.swift; sourceTree = "<group>"; };
+		5D0BB4EA2E85C34E00145AFF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5D0BB4EC2E85C35B00145AFF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5D0BB4EF2E85C35B00145AFF /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		5D0BB4FD2E85C70500145AFF /* GenericError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenericError.swift; sourceTree = "<group>"; };
+		5D0BB4FF2E85C78600145AFF /* AsyncImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsyncImageView.swift; sourceTree = "<group>"; };
+		5D0BB5012E85C79C00145AFF /* ApiManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiManager.swift; sourceTree = "<group>"; };
+		5D0BB5042E85C8A500145AFF /* ProductsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductsRepository.swift; sourceTree = "<group>"; };
+		5D0BB5062E85C8BB00145AFF /* ProductsRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductsRepositoryProtocol.swift; sourceTree = "<group>"; };
+		5D0BB50C2E85C99C00145AFF /* ButtonGeneric.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonGeneric.swift; sourceTree = "<group>"; };
+		5D0BB50E2E85C9AB00145AFF /* CardGeneric.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardGeneric.swift; sourceTree = "<group>"; };
+		5D0BB5102E85C9FE00145AFF /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		5D0BB5122E85CA7C00145AFF /* ListProductView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListProductView.swift; sourceTree = "<group>"; };
+		5D0BB5142E85CA8D00145AFF /* ListProductViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListProductViewModel.swift; sourceTree = "<group>"; };
+		5D0BB5162E85CA9F00145AFF /* ProductsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductsModel.swift; sourceTree = "<group>"; };
+		5D0BB5192E85CB8A00145AFF /* UseCaseProducts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseProducts.swift; sourceTree = "<group>"; };
+		5D0BB51B2E85CBAA00145AFF /* UseCaseProductsProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseProductsProtocol.swift; sourceTree = "<group>"; };
+		5D0BB51E2E85CC4E00145AFF /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		5D0BB5222E85CCA100145AFF /* DestinationEnum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestinationEnum.swift; sourceTree = "<group>"; };
+		5D0BB5242E85CCB100145AFF /* NavigationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationManager.swift; sourceTree = "<group>"; };
+		5D0BB5262E85CF4A00145AFF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5D0BB4E22E85C34E00145AFF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5D0BB4DC2E85C34E00145AFF = {
+			isa = PBXGroup;
+			children = (
+				5D0BB4E72E85C34E00145AFF /* ElektraPruebaTecnica */,
+				5D0BB4E62E85C34E00145AFF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5D0BB4E62E85C34E00145AFF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB4E52E85C34E00145AFF /* ElektraPruebaTecnica.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5D0BB4E72E85C34E00145AFF /* ElektraPruebaTecnica */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB5262E85CF4A00145AFF /* Info.plist */,
+				5D0BB5202E85CC7000145AFF /* LFFRNavigationManager */,
+				5D0BB51D2E85CC2D00145AFF /* LFFRUtils */,
+				5D0BB5082E85C93800145AFF /* LFFRUseCases */,
+				5D0BB4F92E85C44B00145AFF /* LFFRRepository */,
+				5D0BB4F82E85C40600145AFF /* LFFRNetwork */,
+				5D0BB4F62E85C3D100145AFF /* LFFRViews */,
+				5D0BB4E82E85C34E00145AFF /* ElektraPruebaTecnicaApp.swift */,
+				5D0BB4EA2E85C34E00145AFF /* ContentView.swift */,
+				5D0BB4EC2E85C35B00145AFF /* Assets.xcassets */,
+				5D0BB4EE2E85C35B00145AFF /* Preview Content */,
+			);
+			path = ElektraPruebaTecnica;
+			sourceTree = "<group>";
+		};
+		5D0BB4EE2E85C35B00145AFF /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB4EF2E85C35B00145AFF /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		5D0BB4F62E85C3D100145AFF /* LFFRViews */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB50B2E85C97500145AFF /* ListProduct */,
+				5D0BB50A2E85C96B00145AFF /* HomeView */,
+				5D0BB5092E85C96100145AFF /* Components */,
+			);
+			path = LFFRViews;
+			sourceTree = "<group>";
+		};
+		5D0BB4F82E85C40600145AFF /* LFFRNetwork */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB4FC2E85C55800145AFF /* GenericError */,
+				5D0BB4FB2E85C54800145AFF /* AsyncImage */,
+				5D0BB4FA2E85C52F00145AFF /* ApiManager */,
+			);
+			path = LFFRNetwork;
+			sourceTree = "<group>";
+		};
+		5D0BB4F92E85C44B00145AFF /* LFFRRepository */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB5032E85C87500145AFF /* ProductsRepository */,
+			);
+			path = LFFRRepository;
+			sourceTree = "<group>";
+		};
+		5D0BB4FA2E85C52F00145AFF /* ApiManager */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB5012E85C79C00145AFF /* ApiManager.swift */,
+			);
+			path = ApiManager;
+			sourceTree = "<group>";
+		};
+		5D0BB4FB2E85C54800145AFF /* AsyncImage */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB4FF2E85C78600145AFF /* AsyncImageView.swift */,
+			);
+			path = AsyncImage;
+			sourceTree = "<group>";
+		};
+		5D0BB4FC2E85C55800145AFF /* GenericError */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB4FD2E85C70500145AFF /* GenericError.swift */,
+			);
+			path = GenericError;
+			sourceTree = "<group>";
+		};
+		5D0BB5032E85C87500145AFF /* ProductsRepository */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB5042E85C8A500145AFF /* ProductsRepository.swift */,
+				5D0BB5062E85C8BB00145AFF /* ProductsRepositoryProtocol.swift */,
+			);
+			path = ProductsRepository;
+			sourceTree = "<group>";
+		};
+		5D0BB5082E85C93800145AFF /* LFFRUseCases */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB5182E85CB6900145AFF /* UsesCaseProducts */,
+			);
+			path = LFFRUseCases;
+			sourceTree = "<group>";
+		};
+		5D0BB5092E85C96100145AFF /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB50C2E85C99C00145AFF /* ButtonGeneric.swift */,
+				5D0BB50E2E85C9AB00145AFF /* CardGeneric.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		5D0BB50A2E85C96B00145AFF /* HomeView */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB5102E85C9FE00145AFF /* HomeView.swift */,
+			);
+			path = HomeView;
+			sourceTree = "<group>";
+		};
+		5D0BB50B2E85C97500145AFF /* ListProduct */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB5122E85CA7C00145AFF /* ListProductView.swift */,
+				5D0BB5142E85CA8D00145AFF /* ListProductViewModel.swift */,
+				5D0BB5162E85CA9F00145AFF /* ProductsModel.swift */,
+			);
+			path = ListProduct;
+			sourceTree = "<group>";
+		};
+		5D0BB5182E85CB6900145AFF /* UsesCaseProducts */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB5192E85CB8A00145AFF /* UseCaseProducts.swift */,
+				5D0BB51B2E85CBAA00145AFF /* UseCaseProductsProtocol.swift */,
+			);
+			path = UsesCaseProducts;
+			sourceTree = "<group>";
+		};
+		5D0BB51D2E85CC2D00145AFF /* LFFRUtils */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB51E2E85CC4E00145AFF /* LoadingView.swift */,
+			);
+			path = LFFRUtils;
+			sourceTree = "<group>";
+		};
+		5D0BB5202E85CC7000145AFF /* LFFRNavigationManager */ = {
+			isa = PBXGroup;
+			children = (
+				5D0BB5222E85CCA100145AFF /* DestinationEnum.swift */,
+				5D0BB5242E85CCB100145AFF /* NavigationManager.swift */,
+			);
+			path = LFFRNavigationManager;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5D0BB4E42E85C34E00145AFF /* ElektraPruebaTecnica */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5D0BB4F32E85C35B00145AFF /* Build configuration list for PBXNativeTarget "ElektraPruebaTecnica" */;
+			buildPhases = (
+				5D0BB4E12E85C34E00145AFF /* Sources */,
+				5D0BB4E22E85C34E00145AFF /* Frameworks */,
+				5D0BB4E32E85C34E00145AFF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ElektraPruebaTecnica;
+			productName = ElektraPruebaTecnica;
+			productReference = 5D0BB4E52E85C34E00145AFF /* ElektraPruebaTecnica.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5D0BB4DD2E85C34E00145AFF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					5D0BB4E42E85C34E00145AFF = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = 5D0BB4E02E85C34E00145AFF /* Build configuration list for PBXProject "ElektraPruebaTecnica" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5D0BB4DC2E85C34E00145AFF;
+			productRefGroup = 5D0BB4E62E85C34E00145AFF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5D0BB4E42E85C34E00145AFF /* ElektraPruebaTecnica */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5D0BB4E32E85C34E00145AFF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D0BB4F02E85C35B00145AFF /* Preview Assets.xcassets in Resources */,
+				5D0BB4ED2E85C35B00145AFF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5D0BB4E12E85C34E00145AFF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D0BB5232E85CCA100145AFF /* DestinationEnum.swift in Sources */,
+				5D0BB4FE2E85C70500145AFF /* GenericError.swift in Sources */,
+				5D0BB51C2E85CBAA00145AFF /* UseCaseProductsProtocol.swift in Sources */,
+				5D0BB50F2E85C9AB00145AFF /* CardGeneric.swift in Sources */,
+				5D0BB4EB2E85C34E00145AFF /* ContentView.swift in Sources */,
+				5D0BB5112E85C9FE00145AFF /* HomeView.swift in Sources */,
+				5D0BB51F2E85CC4E00145AFF /* LoadingView.swift in Sources */,
+				5D0BB5022E85C79C00145AFF /* ApiManager.swift in Sources */,
+				5D0BB5052E85C8A500145AFF /* ProductsRepository.swift in Sources */,
+				5D0BB5072E85C8BB00145AFF /* ProductsRepositoryProtocol.swift in Sources */,
+				5D0BB4E92E85C34E00145AFF /* ElektraPruebaTecnicaApp.swift in Sources */,
+				5D0BB5252E85CCB100145AFF /* NavigationManager.swift in Sources */,
+				5D0BB5002E85C78600145AFF /* AsyncImageView.swift in Sources */,
+				5D0BB5132E85CA7C00145AFF /* ListProductView.swift in Sources */,
+				5D0BB5152E85CA8D00145AFF /* ListProductViewModel.swift in Sources */,
+				5D0BB51A2E85CB8A00145AFF /* UseCaseProducts.swift in Sources */,
+				5D0BB5172E85CA9F00145AFF /* ProductsModel.swift in Sources */,
+				5D0BB50D2E85C99C00145AFF /* ButtonGeneric.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5D0BB4F12E85C35B00145AFF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5D0BB4F22E85C35B00145AFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5D0BB4F42E85C35B00145AFF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ElektraPruebaTecnica/Preview Content\"";
+				DEVELOPMENT_TEAM = 92873A9467;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ElektraPruebaTecnica/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ElektraPT.ElektraPruebaTecnica;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5D0BB4F52E85C35B00145AFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ElektraPruebaTecnica/Preview Content\"";
+				DEVELOPMENT_TEAM = 92873A9467;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ElektraPruebaTecnica/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ElektraPT.ElektraPruebaTecnica;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5D0BB4E02E85C34E00145AFF /* Build configuration list for PBXProject "ElektraPruebaTecnica" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D0BB4F12E85C35B00145AFF /* Debug */,
+				5D0BB4F22E85C35B00145AFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5D0BB4F32E85C35B00145AFF /* Build configuration list for PBXNativeTarget "ElektraPruebaTecnica" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D0BB4F42E85C35B00145AFF /* Debug */,
+				5D0BB4F52E85C35B00145AFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5D0BB4DD2E85C34E00145AFF /* Project object */;
+}
